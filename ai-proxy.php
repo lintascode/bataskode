@@ -3,7 +3,7 @@
 // SETTING SEKALI SAJA (HANYA ADMIN): upload ke public_html sejajar index.html,
 // ganti PASTE_API_KEY_ANDA_DI_SINI dengan API Key Gemini Anda, ganti 123456
 // dengan PIN admin Anda. Simpan. Selesai. Key tidak pernah dikirim ke browser.
-$GEMINI_API_KEY = 'PASTE_API_KEY_ANDA_DI_SINI';
+$GEMINI_API_KEY = 'AQ.Ab8RN6I0dTLQoCeMPjGqWoLwA4dRNyjMDHG6x-W-WhzLDeVLJQ';
 $ADMIN_PIN = '123456';
 $DEFAULT_MODEL = 'gemini-3.5-flash-lite';
 $FALLBACKS = ['gemini-3.5-flash-lite','gemini-3-flash','gemini-3.5-flash'];
